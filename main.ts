@@ -7,7 +7,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const OPENING: string = "I opened 47 tabs because the typo could be hiding in any of them,";
-const FEAR: string = "and closing one felt like letting a suspect walk free.";
+const FEAR: string = "and closing one felt like letting the suspect walk free.";
 
 function renderLine(): string {
   return [OPENING, FEAR].join(" ");
